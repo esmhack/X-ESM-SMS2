@@ -6,6 +6,8 @@ A complete PHP platform to run **your own bulk SMS business** — multi-provider
 > **To buy:** contact us on WhatsApp — [Chat on WhatsApp](https://wa.me/201061604747)
 > You receive the full package + your personal serial key after payment.
 
+🌍 **Arabic version:** https://github.com/esmhack/X-ESM-SMS2-ar
+
 ---
 
 ## 🎯 Live Demo
